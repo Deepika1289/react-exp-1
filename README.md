@@ -1,12 +1,23 @@
-# React + Vite
+# Experiment 1: Setup React Project and Display "Hello React!"
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Aim
+To setup a new React project using Vite and display "Hello React!" in the browser.
 
-Currently, two official plugins are available:
+## Steps
+1. Install Node.js and npm.
+2. Run `npm create vite@latest hello-react`.
+3. Select framework: React, variant: JavaScript.
+4. Navigate to project: `cd hello-react`.
+5. Install dependencies: `npm install`.
+6. Edit `App.jsx` to return `<h1>Hello React!</h1>`.
+7. Run project: `npm run dev`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Output
+Browser displays: "Hello React"
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Learning Outcome
+- Learned how to initialize a React project.
+- Understood folder structure and startup process.
+
+<img width="602" height="234" alt="Screenshot 2025-09-12 195347" src="https://github.com/user-attachments/assets/9ab28048-e920-4e65-9a1d-c48ce153330a" />
